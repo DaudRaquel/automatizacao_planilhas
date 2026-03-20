@@ -1,5 +1,7 @@
 # 📋 Automatização de Planilhas de Tarifas
 
+![Tests](https://github.com/DaudRaquel/automatizacao_planilhas/actions/workflows/tests.yml/badge.svg)
+
 Automação do cálculo e geração de planilhas de tarifas financeiras. Lê uma tabela de regras de tarifação, aplica sobre transações e gera relatório Excel formatado com detalhes e resumo por estabelecimento.
 
 ## ✨ Funcionalidades
